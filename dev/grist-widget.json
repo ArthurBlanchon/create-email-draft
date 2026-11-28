@@ -56,11 +56,11 @@
       "url": "https://github.com/ArthurBlanchon"
     }
   ],
-  "lastUpdatedAt": "2026-11-27T22:00:31.400Z",
+  "lastUpdatedAt": "2026-11-28T15:45:44.864Z",
   "gristWidgetSdk": {
     "schema": 1,
     "channel": "dev",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "repository": "https://github.com/ArthurBlanchon/create-email-draft",
     "license": "MIT",
     "sdk": "0.8.0",
